@@ -67,7 +67,7 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="mt-8 pt-6 dark:border-[#1F2937] border-slate-100 border-t text-center text-xs dark:text-[#94A3B8] text-slate-500">
-          © {new Date().getFullYear()} Vamshi Chandra. Designed & engineered with React, TypeScript, Tailwind CSS & Three.js.
+          © {new Date().getFullYear()} Vuddemarri Chandra Vamshi. 
         </div>
       </div>
     </footer>
